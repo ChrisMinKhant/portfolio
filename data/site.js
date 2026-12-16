@@ -28,8 +28,7 @@ window.SITE_DATA = {
     {
       title: "Why I Started a Daily Engineering Journal",
       date: "2026-12-08",
-      excerpt:
-        "Notes on keeping writing lightweight, honest, and easy to publish every day.",
+      excerpt: "Learning is a journey. Making mistakes is a journey.",
       content: "content/journals/why-i-started-a-daily-journal.md",
     },
     {
