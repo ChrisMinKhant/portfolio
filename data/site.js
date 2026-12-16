@@ -33,18 +33,11 @@ window.SITE_DATA = {
       content: "content/journals/why-i-started-a-daily-journal.md",
     },
     {
-      title: "Designing With Just Three Colors",
-      date: "2026-12-07",
+      title: "Dumping Large Data into the Agent",
+      date: "2026-12-16",
       excerpt:
-        "Using the 60-20-20 rule with white, near-black, and green to keep interfaces calm.",
-      content: "content/journals/designing-with-three-colors.md",
-    },
-    {
-      title: "Small Tools Tend to Last Longer",
-      date: "2026-12-05",
-      excerpt:
-        "Zero-dependency static sites age gracefully and stay easy to maintain.",
-      content: "content/journals/small-tools-last-longer.md",
+        "Our main focus will be re-engineering the context and data preparation pipeline.",
+      content: "content/journals/dumping-large-data-into-the-agent.md",
     },
   ],
 
